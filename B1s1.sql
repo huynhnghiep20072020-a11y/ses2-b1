@@ -1,0 +1,12 @@
+
+DROP DATABASE IF EXISTS chage; 
+CREATE DATABASE chage;
+
+USE chage;
+
+CREATE TABLE PRODUCTS (
+    ID INT AUTO_INCREMENT PRIMARY KEY,
+    ProductName VARCHAR(50),
+    Price DECIMAL(18, 4),
+    Description TEXT
+);
